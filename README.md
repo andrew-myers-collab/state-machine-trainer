@@ -1,5 +1,7 @@
 # state-machine-trainer
 
+[![ci](https://github.com/andrew-myers-collab/state-machine-trainer/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/state-machine-trainer/actions/workflows/ci.yml)
+
 Hand-written state machines for small controllers often have states that nothing can reach, two transitions that fight over one event, and a diagram that no longer matches the code. This tool reads one JSON state machine definition, checks it, draws it as a Mermaid diagram, generates Arduino code from the same file, and runs event scripts in a simulator that prints a trace and coverage. Python 3, standard library only.
 
 ## Quick start
